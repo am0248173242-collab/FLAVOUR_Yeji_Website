@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>FLAVOUR — Staff Orders</title><link rel="stylesheet" href="/static/css/style.css"></head>
+<body class="staff-body" data-page="staff"><header class="staff-topbar"><a class="brand" href="/">FLAVOUR <span>— Orders</span></a><div class="staff-stats"><div><small>ACTIVE ORDERS</small><strong id="activeCount">0</strong></div><div><small>TOTAL TODAY</small><strong id="todaySales">GH₵0.00</strong></div><div class="waiter">Waiter: <b>On Duty</b></div></div></header>
+<main class="staff-main"><div class="staff-heading"><div><p class="eyebrow">ORDER MANAGEMENT</p><h1>Orders Dashboard</h1></div><div class="staff-tools"><span id="lastUpdated">Connecting…</span><button id="refreshOrders" class="button button-dark">↻ Refresh</button></div></div>
+<div id="staffError" class="alert hidden"></div>
+<div class="orders-board">
+<section class="order-column"><header class="column-head new-head"><h2>NEW ORDERS</h2><span id="newCount">0</span></header><div class="order-list" id="newOrders"></div></section>
+<section class="order-column"><header class="column-head preparing-head"><h2>PREPARING</h2><span id="preparingCount">0</span></header><div class="order-list" id="preparingOrders"></div></section>
+<section class="order-column"><header class="column-head ready-head"><h2>READY</h2><span id="readyCount">0</span></header><div class="order-list" id="readyOrders"></div></section>
+<section class="order-column"><header class="column-head delivered-head"><h2>DELIVERED</h2><span id="deliveredCount">0</span></header><div class="order-list" id="deliveredOrders"></div></section>
+</div></main><script src="/static/js/staff.js"></script></body></html>
