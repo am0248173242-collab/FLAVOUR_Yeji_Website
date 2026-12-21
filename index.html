@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FLAVOUR Yeji — delicious local food and fast food with free delivery in Yeji, Ghana.">
+  <title>FLAVOUR — Best Food in Yeji</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body data-page="home">
+<header class="topbar">
+  <a class="brand" href="/">FLAVOUR <span>— Yeji</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+  <nav id="mainNav"><a href="#menu">Menu</a><a href="#why">Why Flavour</a><a href="/track">Track Order</a><a class="nav-order" href="#menu">Order Now</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">GOOD FOOD. GOOD MOOD.</p>
+      <h1>FLAVOUR — Best Food in <span>Yeji</span></h1>
+      <p>Fresh, tasty meals made with love and delivered hot to your door.</p>
+      <div class="hero-pills"><span>FREE DELIVERY IN YEJI</span><span>Open 8am – 10pm</span></div>
+      <a class="button button-red" href="#menu">ORDER NOW</a>
+    </div>
+    <div class="hero-photo" role="img" aria-label="A delicious spread of freshly prepared food"></div>
+  </section>
+
+  <section class="section menu-section" id="menu">
+    <div class="section-heading"><div><p class="eyebrow">WHAT ARE YOU CRAVING?</p><h2>Our Menu</h2></div><p>All meals from GH₵30</p></div>
+    <div class="filters" id="categoryFilters">
+      <button class="filter active" data-category="All">All</button>
+      <button class="filter" data-category="Local Food">Local Food</button>
+      <button class="filter" data-category="Pizza">Pizza</button>
+      <button class="filter" data-category="Shawarma">Shawarma</button>
+      <button class="filter" data-category="Drinks">Drinks</button>
+    </div>
+    <div class="menu-grid" id="menuGrid">
+      <article class="menu-card" data-category="Local Food"><div class="food-photo photo-waakye"></div><div class="menu-info"><span class="food-category">LOCAL FOOD</span><h3>Waakye</h3><p>From GH₵30</p><button class="button button-red order-food" data-food="Waakye">+ Order</button></div></article>
+      <article class="menu-card" data-category="Local Food"><div class="food-photo photo-jollof"></div><div class="menu-info"><span class="food-category">LOCAL FOOD</span><h3>Jollof Rice</h3><p>From GH₵30</p><button class="button button-red order-food" data-food="Jollof Rice">+ Order</button></div></article>
+      <article class="menu-card" data-category="Local Food"><div class="food-photo photo-friedrice"></div><div class="menu-info"><span class="food-category">LOCAL FOOD</span><h3>Fried Rice</h3><p>From GH₵30</p><button class="button button-red order-food" data-food="Fried Rice">+ Order</button></div></article>
+      <article class="menu-card" data-category="Local Food"><div class="food-photo photo-fufu"></div><div class="menu-info"><span class="food-category">LOCAL FOOD</span><h3>Fufu</h3><p>From GH₵30</p><button class="button button-red order-food" data-food="Fufu">+ Order</button></div></article>
+      <article class="menu-card" data-category="Local Food"><div class="food-photo photo-banku"></div><div class="menu-info"><span class="food-category">LOCAL FOOD</span><h3>Banku and Tilapia</h3><p>From GH₵30</p><button class="button button-red order-food" data-food="Banku and Tilapia">+ Order</button></div></article>
+      <article class="menu-card" data-category="Pizza"><div class="food-photo photo-pizza"></div><div class="menu-info"><span class="food-category">PIZZA</span><h3>Pizza</h3><p>From GH₵30</p><button class="button button-red order-food" data-food="Pizza">+ Order</button></div></article>
+      <article class="menu-card" data-category="Shawarma"><div class="food-photo photo-shawarma"></div><div class="menu-info"><span class="food-category">SHAWARMA</span><h3>Shawarma</h3><p>From GH₵30</p><button class="button button-red order-food" data-food="Shawarma">+ Order</button></div></article>
+      <article class="menu-card" data-category="Drinks"><div class="food-photo photo-drink"></div><div class="menu-info"><span class="food-category">DRINKS</span><h3>Soft Drink</h3><p>From GH₵30</p><button class="button button-red order-food" data-food="Soft Drink">+ Order</button></div></article>
+    </div>
+  </section>
+
+  <section class="why-section" id="why"><div class="section"><p class="eyebrow">THE FLAVOUR PROMISE</p><h2>Good food, made easy.</h2><div class="why-grid"><div><span class="why-icon">🚚</span><h3>Free Delivery</h3><p>Enjoy free delivery around Yeji.</p></div><div><span class="why-icon">📱</span><h3>MoMo & Cash</h3><p>Pay with MoMo or cash on delivery.</p></div><div><span class="why-icon">🍲</span><h3>Fresh & Hot</h3><p>Prepared fresh and served hot.</p></div></div></div></section>
+</main>
+<footer><a class="brand" href="/">FLAVOUR <span>— Yeji</span></a><p>Yeji, Bono East Region, Ghana</p><p><a href="https://wa.me/233248173242">WhatsApp</a> · <a href="tel:+233248173242">Call Us: 0248173242</a></p><small>© <span id="year"></span> FLAVOUR Yeji. All rights reserved.</small></footer>
+<script src="/static/js/customer.js"></script>
+</body></html>
